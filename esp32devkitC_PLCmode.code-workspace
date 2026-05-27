@@ -1,0 +1,18 @@
+{
+  "folders": [
+    { "path": "." }
+  ],
+  "settings": {
+    "platformio-ide.activateOnlyOnPlatformIOProject": true,
+    "files.associations": {
+      "*.ino": "cpp"
+    },
+    "C_Cpp.default.cppStandard": "c++17"
+  },
+  "extensions": {
+    "recommendations": [
+      "platformio.platformio-ide",
+      "ms-vscode.cpptools"
+    ]
+  }
+}
